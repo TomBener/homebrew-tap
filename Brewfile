@@ -65,6 +65,7 @@ brew "node"
 brew "pnpm"
 # brew "tag"
 brew "ffmpeg"
+brew "yt-dlp"
 brew "wader/tap/fq"
 # brew "ocrmypdf"
 # brew "tesseract-lang"
@@ -145,6 +146,8 @@ brew "steipete/tap/remindctl"  # Apple Reminders CLI
 brew "steipete/tap/imsg"  # iMessage CLI
 # acal 来自未受信任的 tap，brew bundle 前先跑：brew trust --formula helmi/tap/acal
 brew "helmi/tap/acal"  # Apple Calendar CLI
+brew "tippecanoe"
+brew "osmium-tool"
 # brew "yazi"
 # brew "anomalyco/tap/opencode"
 # brew "macos-trash"
