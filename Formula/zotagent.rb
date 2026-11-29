@@ -1,9 +1,9 @@
 class Zotagent < Formula
   desc "Zotero literature search CLI for AI agents"
   homepage "https://github.com/TomBener/zotagent"
-  version "2026.11.24"
-  url "https://github.com/TomBener/zotagent/releases/download/v2026.11.24/zotagent-2026.11.24.tgz"
-  sha256 "cdeed0ddef6b808e1144241f9110e9b097e162f77ab66890e2c838165f1499f3"
+  version "2026.11.29"
+  url "https://github.com/TomBener/zotagent/releases/download/v2026.11.29/zotagent-2026.11.29.tgz"
+  sha256 "d4d5ac38242b4311a55ddb5255d8733c49e02144fb691a824e1f11d294781505"
 
   livecheck do
     url :stable
