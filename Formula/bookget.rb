@@ -2,7 +2,7 @@ class Bookget < Formula
   desc "数字古籍图书下载工具"
   homepage "https://github.com/deweizhu/bookget"
   license "GPL-3.0"
-  version "25.0701"
+  version "26.1130"
 
   livecheck do
     url :url
@@ -10,13 +10,13 @@ class Bookget < Formula
   end
 
   on_arm do
-    url "https://github.com/deweizhu/bookget/releases/download/v25.0701/bookget-macos-arm64"
-    sha256 "7e1fdfc156c000fd02adc6a8cedeb9c9336ac02b3ea7971e00700e4eee3eea7d"
+    url "https://github.com/deweizhu/bookget/releases/download/v26.1130/bookget-macos-arm64"
+    sha256 "2060efd626e49438e3188697e2b89f19c42f8dd16075816ed00f23f632d24421"
   end
 
   on_intel do
-    url "https://github.com/deweizhu/bookget/releases/download/v25.0701/bookget-macos"
-    sha256 "4ed60aeeb0c930b0e9adfb9063c0461bad16eb98dac9eef52d8b7a0469145913"
+    url "https://github.com/deweizhu/bookget/releases/download/v26.1130/bookget-macos"
+    sha256 "523158fc49836fa7545f0f962cba6491c50135bda67674526bd7b6e903b9b184"
   end
   def install
     bin.install Hardware::CPU.arm? ? "bookget-macos-arm64" : "bookget-macos" => "bookget"
