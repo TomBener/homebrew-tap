@@ -1,9 +1,9 @@
 # Formula code for installing the prerelease of Quarto
 
 cask "quarto-prerelease" do
-  version "1.12.3"
-  sha256 "5225c0b491527dab2851fa4b44aa3c5f11cd5e3d2cf5bc9000f5c822426805e2"
-  url "https://github.com/quarto-dev/quarto-cli/releases/download/v1.12.3/quarto-1.12.3-macos.pkg"
+  version "1.12.4"
+  sha256 "b45463fd2da4865f72f58e1529a92f992fa24434cb0d0e21258280af10c93c4e"
+  url "https://github.com/quarto-dev/quarto-cli/releases/download/v1.12.4/quarto-1.12.4-macos.pkg"
   name "quarto"
   desc "Scientific and technical publishing system built on Pandoc"
   homepage "https://www.quarto.org"
