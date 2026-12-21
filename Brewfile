@@ -10,18 +10,18 @@
 # /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 # For users in Mainland China
-## Option 1: 适合中国大陆用户使用的 Homebrew 应用代理镜像库 https://github.com/lzwme/homebrew-cn
-# /bin/bash -c "$(curl -fsSL https://mirror.ghproxy.com/raw.githubusercontent.com/lzwme/homebrew-cn/HEAD/install.sh)"
-## Option 2: Homebrew 中文网 https://brew.idayer.com
+## Option 1: Homebrew 中文网 https://brew.idayer.com
 # /bin/bash -c "$(curl -fsSL https://gitee.com/ineo6/homebrew-install/raw/master/install.sh)"
-## Option 3: Homebrew 国内源
+## Option 2: Homebrew 国内源
 # /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
 
-# Install Homebrew Bundle
+# Install from this Brewfile (`brew bundle` is built into Homebrew)
 # ‼️ Review all of these formulae and casks before running the command
 
 # 1. Copy Shell Export Command in Surge or Clash Verge Rev, paste into Terminal and hit Enter.
-# 2. `brew bundle --file ~/Library/Mobile\ Documents/com~apple~CloudDocs/Install-macOS/Homebrew/Brewfile`: Install and upgrade (by default) all dependencies from `Brewfile`.
+# 2. Homebrew only loads third-party taps you trust. Trust the taps used below first:
+#    brew trust --tap tombener/tap steipete/tap helmi/tap finnvoor/tools wader/tap tw93/tap abue-ammar/tinycast artemyurov/tomobar r-lib/rig
+# 3. `brew bundle --file ~/Library/Mobile\ Documents/com~apple~CloudDocs/Install-macOS/Homebrew/Brewfile`: Install and upgrade (by default) all dependencies from `Brewfile`.
 # `brew bundle --help`: Show help messages.
 
 
@@ -139,7 +139,6 @@ brew "opencode"
 brew "steipete/tap/oracle"
 brew "steipete/tap/remindctl"  # Apple Reminders CLI
 brew "steipete/tap/imsg"  # iMessage CLI
-# acal 来自未受信任的 tap，brew bundle 前先跑：brew trust --formula helmi/tap/acal
 brew "helmi/tap/acal"  # Apple Calendar CLI
 brew "tippecanoe"
 brew "osmium-tool"
