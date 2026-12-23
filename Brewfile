@@ -136,7 +136,6 @@ brew "tmux"
 brew "herdr"
 brew "sqlite-rsync"
 brew "opencode"
-brew "steipete/tap/oracle"
 brew "steipete/tap/remindctl"  # Apple Reminders CLI
 brew "steipete/tap/imsg"  # iMessage CLI
 brew "helmi/tap/acal"  # Apple Calendar CLI
@@ -170,7 +169,7 @@ cask "adguard"
 # cask "alfred"
 cask "raycast"
 cask "abue-ammar/tinycast/tinycast"
-cask "iterm2"
+# cask "iterm2"
 cask "ghostty"
 # cask "warp"
 cask "karabiner-elements"
