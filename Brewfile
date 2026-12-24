@@ -180,7 +180,7 @@ cask "obsidian"
 cask "zed"
 # cask "visual-studio-code"
 cask "google-chrome"
-cask "thebrowsercompany-dia"
+# cask "thebrowsercompany-dia"
 # cask "firefox"
 # cask "notion"
 cask "lunar"
@@ -391,7 +391,7 @@ mas "Microsoft Word", id: 462054704
 # mas "Wayback Machine", id: 1472432422
 mas "Eudic", id: 434350458
 # mas "Vimkey", id: 1585682577
-mas "Hush Nag Blocker", id: 1544743900
+# mas "Hush Nag Blocker", id: 1544743900
 mas "Refined GitHub", id: 1519867270
 mas "Obsidian Web Clipper", id: 6720708363
 mas "Command X", id: 6448461551
